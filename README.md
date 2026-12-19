@@ -4,7 +4,7 @@ A Python program that reads a SAM alignment file and reports how reads are mappe
 
 Developed as part of a programming practical in the M1 Bioinformatics program at the University of Montpellier, France (2026).
 
-By Michèle Bindzi Assomo AND 
+By Michèle Bindzi Assomo 
 
 ## Features
 
